@@ -125,6 +125,11 @@
       appNodes[i].textContent = CFG.appName;
     }
 
+    var controllerNodes = document.querySelectorAll('[data-controller]');
+    for (var c = 0; c < controllerNodes.length; c++) {
+      controllerNodes[c].textContent = (controllerNodes[c].closest('[data-lang="en"]') && CFG.controllerNameEn) || CFG.controllerName || CFG.appName;
+    }
+
     var emailNodes = document.querySelectorAll('[data-email]');
     for (var j = 0; j < emailNodes.length; j++) {
       var el = emailNodes[j];
@@ -187,6 +192,12 @@
     if (page === 'privacy') {
       subTr = 'Gizlilik Politikası';
       subEn = 'Privacy Policy';
+    } else if (page === 'kvkk') {
+      subTr = 'KVKK Aydınlatma Metni';
+      subEn = 'Data Protection Notice';
+    } else if (page === 'terms') {
+      subTr = 'Kullanım Koşulları';
+      subEn = 'Terms of Use';
     } else if (page === 'support') {
       subTr = 'Destek ve Yardım Merkezi';
       subEn = 'Support & Help Centre';
@@ -258,6 +269,8 @@
         '<div class="footer-links">' +
           '<a href="index.html"><span data-lang="tr">Tanıtım</span><span data-lang="en">Overview</span></a>' +
           '<a href="privacy.html"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span></a>' +
+          '<a href="kvkk.html"><span data-lang="tr">Aydınlatma Metni</span><span data-lang="en">Data Notice</span></a>' +
+          '<a href="terms.html"><span data-lang="tr">Kullanım Koşulları</span><span data-lang="en">Terms of Use</span></a>' +
           '<a href="support.html"><span data-lang="tr">Destek</span><span data-lang="en">Support</span></a>' +
           '<a href="mailto:' + CFG.contactEmail + '">' + CFG.contactEmail + '</a>' +
         '</div>';

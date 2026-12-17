@@ -8,9 +8,12 @@
 window.SITE_CONFIG = {
   appName: 'Habimals',
   contactEmail: 'destek@habimals.com',
+  // Veri sorumlusunun kimliği (KVKK m.10 zorunlu): gerçek ad soyad ya da şirket unvanı. kvkk.html ve terms.html buradan okur.
+  controllerName: 'Yunus Emre Kaya (bireysel geliştirici)',
+  controllerNameEn: 'Yunus Emre Kaya (independent developer)',
   copyrightYear: '2026',
   privacyUpdated: {
-    tr: '30 Ekim 2026',
-    en: '30 October 2026'
+    tr: '17 Aralık 2026',
+    en: '17 December 2026'
   }
 };
