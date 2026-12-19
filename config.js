@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   controllerNameEn: 'Yunus Emre Kaya (independent developer)',
   copyrightYear: '2026',
   privacyUpdated: {
-    tr: '17 Aralık 2026',
-    en: '17 December 2026'
+    tr: '19 Aralık 2026',
+    en: '19 December 2026'
   }
 };
